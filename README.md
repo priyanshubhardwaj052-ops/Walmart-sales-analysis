@@ -1,6 +1,6 @@
 # Walmart Sales Analysis
 
-A comprehensive data analysis project for Walmart sales data with interactive visualizations using Python, MySQL, and Plotly.
+A comprehensive data analytics project that explores Walmart sales data using MySQL for data extraction and business insights and Plotly for interactive visualizations. The project focuses on uncovering sales trends, customer behavior, product performance, revenue patterns, and branch-wise business metrics through SQL-driven analysis and dynamic dashboards.
 
 ## 📊 Project Overview
 
